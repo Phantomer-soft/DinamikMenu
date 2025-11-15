@@ -1,0 +1,25 @@
+﻿@model List<DinamikMenu.Models.Yemekler>
+@{
+    ViewData["Title"] = "Menü";
+   
+    <div class="container">
+        <div class="row"> 
+           @foreach(var item in Model)
+            {
+                <div class="items">
+                    <div>
+                        <h4>@item.YemekAdi</h4>
+                    </div>
+                    <div>
+                        <img src="@item.Resimlink" width="120px" height="120px" />
+                    </div>
+                    <div>
+                        @item.Fiyat
+                    </div>
+                      
+                </div>
+            }
+        </div>
+    
+    </div>
+}
